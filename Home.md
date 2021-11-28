@@ -12,9 +12,9 @@ end : String
 ```
 
 
-```javascript
 #### User
 
+```javascript 
 {
 name : String
 email : String
