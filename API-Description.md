@@ -32,8 +32,8 @@
     title : String
     userId : String
     name : String
-    start : String
-    end : String
+    start : Date
+    end : Date
 }
 ```
 
