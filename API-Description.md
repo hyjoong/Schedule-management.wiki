@@ -1,6 +1,3 @@
-### API 명세서
-
-
 ### API 목록
 
 #### Schedule
