@@ -179,9 +179,9 @@ none
 
 
 ## 일정 삭제
-- 성공 - 204 OK
 
 ### DELETE/schedules/:id
+- 성공 - 204 OK
 
 #### Request
 
