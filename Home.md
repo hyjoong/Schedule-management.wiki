@@ -1,6 +1,25 @@
+### API 명세 도출
+
+
+### API 목록
+
+#### Schedule
+- GET /Schedules
+- GET /Schedules/:id
+- GET /Schedules/name
+- POST /Schedules
+- PUT /Schedules/:id
+- DELETE /Schedules/:id
+
+#### Auth
+- GET /auth/me
+- POST /auth/signup
+- POST /auth/login
+
+
 ## Schema
 
-#### Plan
+#### Schedule
 ```javascript
 {
 title : String,
