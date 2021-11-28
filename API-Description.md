@@ -77,8 +77,116 @@
 - 성공 - 200 OK
 ```javascript
 {
-    token
-    name
+    token 
 }
 ```
 - 실패 - 401 Conflict
+
+## 모든 일정 조회
+
+### GET /schedules
+
+#### Request
+
+none
+
+#### Response
+- 성공 - 200 OK
+- 모든 일정 조회
+```javascript 
+[
+   {
+     "_id": "61a1d5f4e9b1d54d233c7ad0",
+     "title": "게임하기",
+     "userId": "61925a12ef93efabbe1bd530",
+     "name": "hyjoong",
+     "start": "2021-11-28T00:00:00.000Z",
+     "end": "2021-11-29T00:00:00.000Z",
+     "__v": 0,
+     "id": "61a1d5f4e9b1d54d233c7ad0"
+   },
+   ..
+]
+
+ 
+```
+- 실패 - 400 Conflict
+
+
+## 특정 유저의 일정 조회
+
+### GET /schedules/:name
+
+#### Request
+
+none
+
+#### Response
+- 성공 - 200 OK
+- 특정 유저의 일정 조회
+```javascript 
+[
+   {
+     "_id": "61a1d5f4e9b1d54d233c7ad0",
+     "title": "게임하기",
+     "userId": "61925a12ef93efabbe1bd530",
+     "name": "hyjoong",
+     "start": "2021-11-28T00:00:00.000Z",
+     "end": "2021-11-29T00:00:00.000Z",
+     "__v": 0,
+     "id": "61a1d5f4e9b1d54d233c7ad0"
+   },
+   ..
+]
+
+ 
+```
+- 실패 - 404 Conflict
+
+  
+
+## 계획 추가
+
+### POST /schedules
+
+#### Request
+
+```javascript
+{
+    "title":"계획 설명",
+    "start":"계획 시작 날짜",
+    "end":"계획 종료 날짜",
+}
+```
+
+#### Response
+- 성공 - 201 OK
+```javascript
+{
+    "title":"계획 설명",
+    "start":"계획 시작 날짜",
+    "end":"계획 종료 날짜",
+    "_id":"계획 id",
+    "id":"계획 id",
+    "userId": "유저 아이디",
+    "__v" : "버전 키"
+ 
+}
+```
+- 실패 - 401 Conflict
+
+
+
+## 일정 삭제
+- 성공 - 204 OK
+
+### DELETE/schedules/:id
+
+#### Request
+
+none
+
+#### Response
+ 
+```
+- 실패 - 403, 404 Conflict
