@@ -37,6 +37,16 @@
 }
 ```
 
+#### Board
+```javascript
+{
+    name : String 
+    text: String
+    userId : String
+}
+```
+
+
 ## 회원가입
 
 ### POST /auth/signup
@@ -187,3 +197,41 @@ none
 #### Response
  
 - 실패 - 403, 404 Conflict
+
+
+## 모든 게시글 조회
+### GET /board
+
+#### Request
+
+none
+
+#### Response
+- 성공 - 200 OK
+- 모든 게시글 조회
+```javascript 
+[
+   {
+     "_id": "61a1d5f4e9b1d54d233c7ad0",
+     "userId": "61925a12ef93efabbe1bd530",
+     "name": "hyjoong2", 
+     "text": "카페가기",
+     "__v": 0,
+     "id": "61a1d5f4e9b1d54d233c7ad0"
+   },
+     {
+     "_id": "61a1d5f4e9b1d54d233c777",
+     "userId": "61925a12ef93efabbe1bd111",
+     "name": "hyjoong2", 
+     "text": "공부하기",
+     "__v": 0,
+     "id": "61a1d5f4e9b1d54d233c777"
+   },
+   ...
+]
+
+ 
+```
+- 실패 - 400 Conflict
+
+...
