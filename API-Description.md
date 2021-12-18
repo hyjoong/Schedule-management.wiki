@@ -13,6 +13,14 @@
 - POST /auth/signup
 - POST /auth/login
 
+#### Board
+- GET /board
+- GET /board/:id
+- GET /board/name
+- POST /board
+- PUT /board/:id
+- DELETE /board/:id
+
 
 ## Schema
  
@@ -42,7 +50,10 @@
 {
     name : String 
     text: String
-    userId : String
+    userId : String,
+    image : {
+       data: Buffer, contentType: String
+    }
 }
 ```
 
